@@ -1,11 +1,14 @@
 #include "funciones.h"
 
-float suma(float a, float b)
+float multiplicar(float a, float b)
 {
-    return a + b;
+    return a * b;
 }
 
-float resta(float a, float b)
+float dividir(float a, float b)
 {
-    return a - b;
+    if(b == 0)
+        return 0;
+
+    return a / b;
 }
